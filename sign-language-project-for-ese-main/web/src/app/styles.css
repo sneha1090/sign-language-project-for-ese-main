@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f7f6; color: #142f33; font: 16px/1.5 system-ui, sans-serif; }
+button, textarea { font: inherit; }
+:focus-visible { outline: 3px solid #32998c; outline-offset: 3px; }
